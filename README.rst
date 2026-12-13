@@ -26,6 +26,13 @@ Open http://localhost:8080 and enter the API token when prompted. The API base
 URL is set in ``js/config.js`` and points at ``http://127.0.0.1:3000``, where
 the API listens when run locally with ``sam local start-api``.
 
+Deploying
+=========
+
+After deploying the code set the API in ``config.js`` with::
+
+    export const API_BASE_URL = "https://api.example.com";
+
 Tests
 =====
 

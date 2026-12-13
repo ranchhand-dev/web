@@ -1,5 +1,5 @@
 {
-  "name": "ranchhand-frontend",
+  "name": "ranchhand-web",
   "private": true,
   "type": "module",
   "scripts": {
